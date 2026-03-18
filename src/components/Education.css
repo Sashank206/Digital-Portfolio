@@ -1,0 +1,93 @@
+.edu-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 800px;
+  margin: 2rem auto 0;
+}
+
+.edu-card {
+  display: flex;
+  align-items: center;
+  padding: 2rem;
+  gap: 2rem;
+  border-radius: 16px;
+  background: var(--nav-bg);
+  position: relative;
+  overflow: hidden;
+}
+
+.edu-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  width: 6px;
+  background: var(--gradient-text);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.edu-card:hover::before {
+  opacity: 1;
+}
+
+.edu-icon {
+  font-size: 2.5rem;
+  color: var(--primary-color);
+  background: rgba(59, 130, 246, 0.1);
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  flex-shrink: 0;
+}
+
+[data-theme='dark'] .edu-icon {
+  background: rgba(96, 165, 250, 0.1);
+}
+
+.edu-content {
+  flex: 1;
+}
+
+.edu-degree {
+  font-size: 1.25rem;
+  color: var(--text-color);
+  margin-bottom: 0.5rem;
+  font-family: 'Outfit', sans-serif;
+}
+
+.edu-institution {
+  font-size: 1rem;
+  color: var(--text-color);
+  opacity: 0.8;
+  font-weight: 400;
+  margin-bottom: 0.75rem;
+}
+
+.edu-score {
+  font-weight: 600;
+  font-size: 1.1rem;
+  display: inline-block;
+  padding: 0.25rem 0.75rem;
+  background: rgba(139, 92, 246, 0.1);
+  color: var(--secondary-color);
+  border-radius: 99px;
+}
+
+[data-theme='dark'] .edu-score {
+  background: rgba(139, 92, 246, 0.2);
+}
+
+@media (max-width: 600px) {
+  .edu-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+}
