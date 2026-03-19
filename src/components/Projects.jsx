@@ -13,7 +13,7 @@ const projects = [
     description: 'A MERN stack system for managing dissertation submissions, supervisor allocation, and progress tracking with JWT authentication and role-based access control.',
     tech: ['React.js', 'Node.js', 'Express.js', 'MongoDB'],
     github: 'https://github.com/Sashank206/PG-Dissertation-Management',
-    live: '#',
+    live: 'https://pg-dissertation.vercel.app/',
     image: dissertationImg,
   },
   {
