@@ -38,7 +38,7 @@ const Experience = () => {
                 <FiBriefcase />
               </div>
 
-              <div className="timeline-content glass" whileHover={{ scale: 1.02 }}>
+              <motion.div className="timeline-content glass" whileHover={{ scale: 1.02 }}>
                 <div className="timeline-date">{exp.date}</div>
                 <h3 className="timeline-role">{exp.role}</h3>
                 <h4 className="timeline-company">{exp.company}</h4>
@@ -47,7 +47,7 @@ const Experience = () => {
                     <li key={idx}>{resp}</li>
                   ))}
                 </ul>
-              </div>
+              </motion.div>
             </motion.div>
           ))}
         </div>

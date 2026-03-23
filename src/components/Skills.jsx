@@ -8,6 +8,7 @@ import {
   SiGit, SiGithub, SiPostman
 } from 'react-icons/si';
 import { FaJava } from 'react-icons/fa';
+import { FiUsers, FiMessageSquare, FiZap, FiClock, FiShield } from 'react-icons/fi';
 import './Skills.css';
 
 const skillCategories = [
@@ -47,6 +48,16 @@ const skillCategories = [
       { name: 'Git', icon: <SiGit color="#F05032" /> },
       { name: 'GitHub', icon: <SiGithub color="#181717" /> },
       { name: 'Postman', icon: <SiPostman color="#FF6C37" /> },
+    ]
+  },
+  {
+    title: 'Soft Skills',
+    skills: [
+      { name: 'Teamwork', icon: <FiUsers color="#3b82f6" /> },
+      { name: 'Communication', icon: <FiMessageSquare color="#10b981" /> },
+      { name: 'Problem Solving', icon: <FiZap color="#f59e0b" /> },
+      { name: 'Time Mgmt', icon: <FiClock color="#ef4444" /> },
+      { name: 'Leadership', icon: <FiShield color="#8b5cf6" /> },
     ]
   }
 ];

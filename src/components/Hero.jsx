@@ -16,7 +16,7 @@ const Hero = ({ openCVModal }) => {
           transition={{ duration: 0.8 }}
         >
           <span className="greeting" data-aos="fade-down">Hello, I'm</span>
-          <h1 className="name gradient-text" data-aos="fade-right">Sashank Boddu</h1>
+          <h1 className="name gradient-text" data-aos="fade-right">𝑺𝒂𝒔𝒉𝒂𝒏𝒌 𝑩𝒐𝒅𝒅𝒖</h1>
           
           <div className="title-wrapper" data-aos="fade-up" data-aos-delay="200">
             <TypeAnimation

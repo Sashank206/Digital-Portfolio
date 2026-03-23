@@ -7,17 +7,17 @@ const certificates = [
   {
     title: 'Privacy and Security in Online Social Media',
     issuer: 'NPTEL',
-    link:'https://archive.nptel.ac.in/content/noc/NOC25/SEM2/Ecertificates/106/noc25-cs117/Course/NPTEL25CS117S145870211410477890.pdf'
+    link: 'https://archive.nptel.ac.in/content/noc/NOC25/SEM2/Ecertificates/106/noc25-cs117/Course/NPTEL25CS117S145870211410477890.pdf'
   },
   {
     title: 'Getting Started with Artificial Intelligence',
     issuer: 'IBM SkillsBuild',
-    link:'https://www.credly.com/badges/fbf67777-2c85-4851-ba5c-ce6175f011ba'
+    link: 'https://www.credly.com/badges/fbf67777-2c85-4851-ba5c-ce6175f011ba'
   },
   {
     title: 'Full Stack Developer Bootcamp',
     issuer: 'GeeksforGeeks',
-    link:'https://media.geeksforgeeks.org/courses/certificates/341cea4031f8d75b67e1f298cb04db08.pdf'
+    link: 'https://media.geeksforgeeks.org/courses/certificates/341cea4031f8d75b67e1f298cb04db08.pdf'
   }
 ];
 
@@ -46,8 +46,8 @@ const Certificates = () => {
                   <FiAward className="cert-icon-large" />
                   <h3>Certified By</h3>
                   <p>{cert.issuer}</p>
-                  <button 
-                    className="btn btn-primary small-btn" 
+                  <button
+                    className="btn btn-primary small-btn"
                     onClick={() => cert.link && window.open(cert.link, '_blank')}
                     style={{ opacity: cert.link ? 1 : 0.5, cursor: cert.link ? 'pointer' : 'not-allowed' }}
                   >

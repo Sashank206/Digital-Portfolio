@@ -28,7 +28,7 @@ const Navbar = ({ theme, toggleTheme, openCVModal }) => {
     <nav className={`navbar ${scrolled ? 'scrolled glass' : ''}`}>
       <div className="container nav-container">
         <div className="logo">
-          <Link to="home" smooth={true} duration={500} style={{cursor: 'pointer'}}>
+          <Link to="home" smooth={true} duration={500} style={{ cursor: 'pointer' }}>
             <span className="gradient-text">&lt;Sashank /&gt;</span>
           </Link>
         </div>
@@ -58,7 +58,7 @@ const Navbar = ({ theme, toggleTheme, openCVModal }) => {
           <button className="theme-toggle" onClick={toggleTheme}>
             {theme === 'light' ? <FiMoon size={20} /> : <FiSun size={20} />}
           </button>
-          
+
           <div className="mobile-menu-btn" onClick={() => setMenuOpen(!menuOpen)}>
             {menuOpen ? <FiX size={24} /> : <FiMenu size={24} />}
           </div>
