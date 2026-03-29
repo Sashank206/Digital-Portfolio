@@ -96,7 +96,7 @@ const Contact = () => {
                 name="name" 
                 value={formData.name}
                 onChange={handleChange}
-                placeholder="John Doe" 
+                placeholder="Sashank" 
                 required 
               />
             </div>
@@ -109,7 +109,7 @@ const Contact = () => {
                 name="email" 
                 value={formData.email}
                 onChange={handleChange}
-                placeholder="john@example.com" 
+                placeholder="Sashank@example.com" 
                 required 
               />
             </div>
